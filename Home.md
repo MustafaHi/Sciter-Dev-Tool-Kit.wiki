@@ -1,4 +1,4 @@
-Welcome to the Sciter-Dev-Tool-Kit wiki!
+Welcome to the Sciter Developer tool Kit (SDTK) wiki!
 
 
 **Check the side bar (Pages)**
