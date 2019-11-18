@@ -1,2 +1,2 @@
-# How to get start developing SDTK
+### How to start developing SDTK
  
