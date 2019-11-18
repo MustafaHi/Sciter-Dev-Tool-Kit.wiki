@@ -14,7 +14,7 @@ Update #1 v1.0
 Inspector : 
 - CTRL + Click to open file links in VS Code
 - CTRL + Up/Down arrow scroll commands history
-- Group up css properties
+- Group up CSS properties
 - Render SVG images
 - Render color
 - Double click on color to copy it
