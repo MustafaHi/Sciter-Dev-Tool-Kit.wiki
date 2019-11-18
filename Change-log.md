@@ -6,7 +6,7 @@
 - Pin to top
 - Remove trayIcon on loading new project
 - Guide detached
-- Click on launch inspector to bring it front and focus commandline
+- Click on launch inspector to bring it front and focus command line
 - Close Inspector with uSciter
 - Visual fixes
 - Setting fixes
