@@ -1,0 +1,25 @@
+Update #1 v1.0
+
+μSciter :
+- Home page of last 5 opened projects (sorted by the most recent)
+- Home page button
+- Pin to top
+- Remove trayIcon on loading new project
+- Guide detached
+- Click on launch inspector to bring it front and focus commandline
+- Close Inspector with uSciter
+- Visual fixes
+- Setting fixes
+
+Inspector : 
+- CTRL + Click to open file links in VS Code
+- CTRL + Up/Down arrow scroll commands history
+- Group up css properties
+- Render SVG images
+- Render color
+- Double click on color to copy it
+- Command line fixed to bottom
+- Tab key to focus command line
+- Visual improvements
+- Fix sources doubling
+- Fix uSciter sources showing up in other projects
