@@ -1,4 +1,4 @@
-Update #1 v1.0
+**Update #1 v1.0**
 
 μSciter :
 - Home page of last 5 opened projects (sorted by the most recent)
