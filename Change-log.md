@@ -21,5 +21,5 @@ Inspector :
 - Command line fixed to bottom
 - Tab key to focus command line
 - Visual improvements
-- Fix sources doubling
+- Fix resources doubling
 - Fix uSciter resources showing up in other projects
