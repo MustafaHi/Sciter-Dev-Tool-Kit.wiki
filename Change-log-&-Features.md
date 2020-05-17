@@ -1,3 +1,20 @@
+**Update #2 v1.5**
+
+μSciter :
+- Merged update from original source
+- SQLite built in
+- Live Reload every 2s
+- setting fix
+- closing inspector with usciter disabled for now
+
+Inspector :
+- Improvement to style properties listing
+- Layout improvement to app, log, element path, debugger
+- Fix of log command line and scroll bar
+- Fix of issues with newer versions of Sciter
+
+----
+
 **Update #1 v1.0**
 
 μSciter :
