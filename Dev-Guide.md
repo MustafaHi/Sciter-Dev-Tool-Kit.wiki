@@ -1,5 +1,8 @@
 ### How to start developing SDTK
 
-Make a copy of demo/usciter and demo/inspector inside the [sciter-sdk](https://sciter.com/download/) folder,  
-then copy the usciter/res and inspector/res to folders you copied earlier and replace it content.  
-And compile with your IDE.
+- Go to [Sciter-SDK](https://github.com/c-smile/sciter-sdk)/build.YourOS
+- Start the usciter and inspector builders
+- Replace the `res` folders with [SDTK](https://github.com/MustafaHi/Sciter-Dev-Tool-Kit) folders
+- Start Dev.
+
+> you may need to copy the demo/sciter|inspector files to the solution folders
