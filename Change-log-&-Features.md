@@ -1,3 +1,12 @@
+
+
+**Update #3 v1.8**
+
+- Fixes and Update to make it work with the 4.4.3.30 version
+- Live Reload every 1s
+
+----
+
 **Update #2 v1.5**
 
 μSciter :
