@@ -1,5 +1,13 @@
 
 
+**Update #4 v1.8.1**
+
+Inspector:
+- copy log+
+- double click copy attribute or style
+
+----
+
 **Update #3 v1.8**
 
 - Fixes and Update to make it work with the 4.4.3.30 version
